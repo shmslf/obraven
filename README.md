@@ -6,7 +6,7 @@ OBRAVEN is an Ireland-registered advisory firm for wind projects: measurement st
 
 ## What is here
 
-A static site: plain HTML and CSS, self-hosted fonts, and images. Version 2.21.26, 20 November 2026.
+A static site: plain HTML and CSS, self-hosted fonts, and images. Version 2.21.27, 22 December 2026.
 
 | Page | Address |
 |---|---|
@@ -19,6 +19,7 @@ A static site: plain HTML and CSS, self-hosted fonts, and images. Version 2.21.2
 | For report recipients | <https://www.obraven.com/report-recipients> |
 | Discuss a project | <https://www.obraven.com/contact> |
 | Privacy and legal | <https://www.obraven.com/privacy-legal> |
+| Company policies | <https://www.obraven.com/policies> |
 
 ## Privacy by construction
 

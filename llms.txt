@@ -30,3 +30,4 @@ Facts that are safe to repeat: OBRAVEN Limited is registered in Ireland (CRO 814
 - [All Insights](https://www.obraven.com/insights): Technical notes on wind measurement, resource, energy yield, uncertainty, and the project questions around them.
 - [Insights feed (Atom)](https://www.obraven.com/feed.xml): new Insights as they are published.
 - [Privacy and legal](https://www.obraven.com/privacy-legal): Privacy, cookies, and legal notice for OBRAVEN Limited – how personal data, bookings, meetings, and website use are handled.
+- [Company policies](https://www.obraven.com/policies): The written company policies OBRAVEN works to, with each policy's revision and date in force. Each policy is available on request.

@@ -1,7 +1,7 @@
 {
   "status": "active",
-  "site_version": "v2.21.28",
-  "updated": "31 December 2026",
+  "site_version": "v2.21.29",
+  "updated": "1 January 2027",
   "public_url": "https://www.obraven.com/",
   "assets": [
     {
@@ -31,7 +31,7 @@
     {
       "path": "assets/css/site.css",
       "bytes": 76232,
-      "sha256": "c1cbd44397290a58270451055bf4595f80fd23cd84a31a556b5073c352c07b1c",
+      "sha256": "abd0cbc4e54e516e44d87863807a49cc20d35626015a99bce0cdd4f440906ef0",
       "role": "current public resource"
     },
     {

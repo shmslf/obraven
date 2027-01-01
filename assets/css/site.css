@@ -1,4 +1,4 @@
-/* OBRAVEN website v2.21.25 · © 2027 OBRAVEN Limited */
+/* OBRAVEN website v2.21.32 · © 2027 OBRAVEN Limited */
 @font-face{font-family:"Inter";src:url("../fonts/inter/inter-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Inter";src:url("../fonts/inter/inter-latin-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
 @font-face{font-family:"Inter";src:url("../fonts/inter/inter-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
@@ -91,6 +91,7 @@ strong,b{font-weight:600}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s4)}
 .more{display:inline-flex;align-items:center;gap:.45em;font-weight:600;font-size:.9375rem;color:var(--navy);text-decoration:none}
 .more::after{content:"";flex:none;width:1.05em;height:.68em;background:currentColor;-webkit-mask:var(--arrow) center/contain no-repeat;mask:var(--arrow) center/contain no-repeat;transition:transform .2s var(--ease)}
+@media (max-width:640px){.more{display:inline-block}.more::after{display:inline-block;margin-left:.45em}}
 .more:hover{color:var(--gold)}
 .more:hover::after{transform:translateX(3px)}
 .section--navy .more{color:#fff}
@@ -239,7 +240,7 @@ strong,b{font-weight:600}
 .facts dt{font-family:var(--f-display);font-weight:800;font-size:var(--fs-label);letter-spacing:.16em;text-transform:uppercase;color:var(--slate);margin-bottom:4px}
 .facts dd{margin:0;color:var(--ink)}
 .projects{list-style:none;border-top:1px solid var(--navy)}
-.projects li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,2fr) minmax(0,6fr);gap:var(--s3);padding-block:var(--s3);border-bottom:1px solid var(--navy-hair);align-items:baseline}
+.projects li{display:grid;grid-template-columns:minmax(0,5fr) minmax(8.5rem,2fr) minmax(0,6fr);gap:var(--s3);padding-block:var(--s3);border-bottom:1px solid var(--navy-hair);align-items:baseline}
 .projects h3{font-size:1rem}
 .projects .meta{font-size:var(--fs-small);color:var(--slate)}
 .projects p{margin:0;font-size:var(--fs-small);line-height:1.55}
@@ -476,7 +477,7 @@ strong,b{font-weight:600}
   .record{columns:2}
   .principles>li{grid-template-columns:2.25rem minmax(0,4fr) minmax(0,7fr)}
   .principles>li dl{grid-column:auto}
-  .projects li{grid-template-columns:minmax(0,5fr) minmax(0,2fr) minmax(0,6fr);gap:var(--s2)}
+  .projects li{grid-template-columns:minmax(0,5fr) minmax(8.5rem,2fr) minmax(0,6fr);gap:var(--s2)}
   .chapter-next a{padding-block:var(--s3)}
   .icard .thumb{aspect-ratio:16/10}
 }
@@ -505,7 +506,7 @@ strong,b{font-weight:600}
   .cards,.programme-steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s3)}
   .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
   .steps{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .projects li{grid-template-columns:minmax(0,5fr) minmax(0,2fr) minmax(0,6fr);gap:var(--s2)}
+  .projects li{grid-template-columns:minmax(0,5fr) minmax(8.5rem,2fr) minmax(0,6fr);gap:var(--s2)}
 }
 @media (orientation:portrait) and (min-width:800px) and (max-width:1100px){
   .grid-3,.modes{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s3)}
@@ -862,7 +863,7 @@ h2.eyebrow{font-size:var(--fs-eyebrow);font-weight:800;line-height:1.4;letter-sp
   .data-trio>.data-figure:nth-child(3)>svg{grid-column:2;grid-row:1/span 4}
 }
 @media (min-width:600px) and (max-width:900px){.notes-stack{grid-template-columns:1fr 1fr;gap:var(--s4)}}
-.y8760-months span{min-width:0;overflow:hidden}
+.y8760-months span{min-width:0;white-space:nowrap}
 .foot-logo--tag{width:15rem}
 .foot-logo--plain{display:none}
 .foot-base{gap:var(--s3) var(--s6)}
@@ -874,7 +875,7 @@ h2.eyebrow{font-size:var(--fs-eyebrow);font-weight:800;line-height:1.4;letter-sp
 .foot-logo--tag{margin-top:.3rem}
 .y8760-gold{display:none;align-items:center;gap:.375rem;margin-right:auto}
 .y8760-gold b{display:block;width:1.25rem;height:0;border-top:2px solid var(--gold)}
-@media (max-width:640px){.y8760-gold{display:inline-flex}.y8760-key{flex-wrap:wrap}}
+@media (max-width:640px){.y8760-gold{display:flex;flex:1 0 100%}.y8760-key{flex-wrap:wrap}}
 .foot-logo--tag{width:15.3125rem;margin-top:.338rem}
 .foot-prop{margin-bottom:1rem}
 .fig-method{margin-top:.5rem}

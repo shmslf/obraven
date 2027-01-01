@@ -1,4 +1,4 @@
-/* OBRAVEN website v2.21.32 · © 2027 OBRAVEN Limited */
+/* OBRAVEN website v2.21.33 · © 2027 OBRAVEN Limited */
 @font-face{font-family:"Inter";src:url("../fonts/inter/inter-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Inter";src:url("../fonts/inter/inter-latin-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
 @font-face{font-family:"Inter";src:url("../fonts/inter/inter-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
@@ -439,7 +439,13 @@ strong,b{font-weight:600}
 .prog .bar.soft{fill:rgba(30,58,95,.28)}
 .prog .thin{stroke:var(--navy);stroke-width:2}
 .prog .node{fill:var(--navy)}
-@media (max-width:47.5rem){.prog-figure{overflow-x:auto}.prog{min-width:760px}}
+.prog-phone{display:none}
+@container (max-width:849px){.prog-wide{display:none}.prog-phone{display:block;height:352px}}
+.prog-phone .rl{font-size:13.5px}
+.prog-phone .nl{font-size:12.5px}
+.prog-phone .al{font-size:12px}
+@container (max-width:239px){.prog-phone .nl{font-size:11.5px}.prog-phone .al{font-size:10px}}
+@container (min-width:480px){.prog-phone .rl{font-size:15px}.prog-phone .nl{font-size:14px}.prog-phone .al{font-size:13px}}
 @media (min-width:901px){.assign .k{display:none}}
 @media (max-width:900px){
   .nav-links{max-height:calc(100dvh - var(--header-h) - 2.5px);overflow-y:auto;overscroll-behavior:contain}
@@ -700,7 +706,7 @@ h2.statement{margin:0 0 var(--s4);max-width:20ch}
 @media (min-width:2560px){.stripes-svg{height:18px}}
 @media (max-width:640px){.stripes-svg{height:10px}}
 html{scrollbar-color:var(--slate) var(--paper);scrollbar-width:thin}
-.menu-pop,.prog-figure{scrollbar-color:var(--slate) var(--paper);scrollbar-width:thin}
+.menu-pop{scrollbar-color:var(--slate) var(--paper);scrollbar-width:thin}
 @supports not (scrollbar-color:auto){
   ::-webkit-scrollbar{width:8px;height:8px}
   ::-webkit-scrollbar-track{background:var(--paper)}
@@ -769,7 +775,7 @@ main p,main dd,main figcaption{max-width:40em}
 .rlength .ax{font-size:11px;font-weight:500}
 .rlength .cap{font-size:11px}
 .data-figure .rlength{max-width:36rem}
-figure.hero-figure,figure.data-figure{container-type:inline-size}
+figure.hero-figure,figure.data-figure,figure.prog-figure{container-type:inline-size}
 .yrings{overflow:visible}
 @container (max-width:419px){.yrings .mo,.yrings .note{font-size:15px}.yrings .yr{font-size:13.5px}}
 @container (max-width:299px){.yrings .mo,.yrings .note{font-size:19px}.yrings .yr{font-size:16.5px}}
